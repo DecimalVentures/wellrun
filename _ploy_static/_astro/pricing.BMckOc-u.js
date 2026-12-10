@@ -1,0 +1,1 @@
+globalThis.process??={};globalThis.process.env??={};const E=200,c=.05,s="5%",e=`${s} of collected rent`,o=`Flat ${e}, plus a share of upside we create.`,a="No leasing fee. No renewal fee. No markup on repairs.",N=`${o} ${a}`;export{a as N,E as P,e as S,s as a,o as b,c,N as d};
