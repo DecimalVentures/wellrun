@@ -18,9 +18,9 @@ section[data-slide="1"]>div:first-child{height:min(32rem,45svh)}
 section[data-slide="1"]>div.relative.z-10>.mb-20{margin-inline:3.35rem 3rem}
 }
 /* Phones: let slide 7 assumption units wrap instead of cutting off */
-@media (max-width:1023px){section[data-slide="7"] .truncate{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.15}}
+@media (max-width:1023px){section[data-slide="8"] .truncate{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.15}}
 /* Phones: more room between the slide 13 projection numbers */
-@media (max-width:639px){section[data-slide="13"] td.font-deck-display{font-size:.9rem;padding-left:.75rem}}
+@media (max-width:639px){section[data-slide="14"] td.font-deck-display{font-size:.9rem;padding-left:.75rem}}
 /* Slide 4 on desktop: three columns (tenant and owner | AI employees | human team and contractor), steps run top to bottom */
 @media (min-width:1024px){
 section[data-slide="4"] .relative.grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.7fr) minmax(0,.95fr);grid-template-rows:auto;grid-auto-rows:auto;column-gap:clamp(2rem,4vw,4rem);row-gap:clamp(.5rem,1.6vh,.9rem);align-items:center;margin-bottom:.5rem}
@@ -43,3 +43,13 @@ section[data-slide="4"] .leak-card>div:first-child{grid-column:1;grid-row:1}
 section[data-slide="4"] .leak-card>h3{grid-column:1;grid-row:2;margin-top:.35rem}
 section[data-slide="4"] .leak-card>ul{grid-column:2;grid-row:1/3;margin-top:0;gap:.15rem}
 }
+
+/* Slide 4: point to the Slack example on the next slide */
+section[data-slide="4"]>div>div:first-child>p.text-right{opacity:1;color:var(--color-deck-lime);font-size:.8rem;letter-spacing:.08em}
+/* Slide 5: behind the scenes, Slack screenshot */
+.wr-slack{margin:0;display:flex;flex-direction:column;align-items:center;gap:.75rem;min-height:0}
+.wr-slack-frame{display:block;max-width:100%;border-radius:1rem;background:#fff;padding:clamp(.6rem,1.4vw,1.25rem);box-shadow:0 30px 60px -30px #000c;outline-offset:4px}
+.wr-slack-frame:hover,.wr-slack-frame:focus-visible{outline:2px solid var(--color-deck-lime)}
+.wr-slack-img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100svh - 22rem)}
+.wr-slack-cap{font-size:.8rem;line-height:1.4;text-align:center;opacity:.6}
+@media (max-width:1023px){.wr-slack-img{max-height:none;width:100%}}
