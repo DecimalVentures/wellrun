@@ -17,3 +17,7 @@ section[data-slide="1"]>div.relative.z-10>.max-w-xl{padding-inline:3rem}
 section[data-slide="1"]>div:first-child{height:min(32rem,45svh)}
 section[data-slide="1"]>div.relative.z-10>.mb-20{margin-inline:3.35rem 3rem}
 }
+/* Phones: let slide 7 assumption units wrap instead of cutting off */
+@media (max-width:1023px){section[data-slide="7"] .truncate{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.15}}
+/* Phones: more room between the slide 13 projection numbers */
+@media (max-width:639px){section[data-slide="13"] td.font-deck-display{font-size:.9rem;padding-left:.75rem}}
