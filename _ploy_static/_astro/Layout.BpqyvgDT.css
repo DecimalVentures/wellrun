@@ -109,3 +109,7 @@ section[data-slide="8"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
 .wr-term-v{font-family:var(--font-deck-display);font-size:clamp(1.8rem,min(3vw,5.5vh),3rem);line-height:1;color:var(--color-deck-paper)}
 .wr-term-l{margin-top:.35rem;font-size:.8rem;font-weight:600;color:#f4f4f4b3}
 .wr-term-l{max-width:9rem}
+
+/* Slide 15: five years of projections on desktop */
+@media (min-width:1024px){section[data-slide="15"] .lg\:grid-cols-\[1\.35fr_0\.65fr\]{grid-template-columns:minmax(0,1fr) clamp(15rem,20vw,20rem)}section[data-slide="15"] td.font-deck-display{font-size:clamp(1.2rem,min(2vw,4.4vh),2.6rem)}section[data-slide="15"] tbody th{max-width:13rem}}
+@media (max-width:639px){section[data-slide="15"] td.font-deck-display{font-size:.74rem;padding-left:.3rem}section[data-slide="15"] tbody th{font-size:.7rem}section[data-slide="15"] thead th{font-size:.55rem;letter-spacing:.06em}section[data-slide="15"] .overflow-x-auto{padding-left:.6rem;padding-right:.6rem}}
