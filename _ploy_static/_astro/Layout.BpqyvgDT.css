@@ -8,7 +8,7 @@ section[aria-label="What owners pay"] .font-deck-display{font-size:clamp(2.2rem,
 @media (max-width:1023px){
 section[data-slide="1"]>div.relative.z-10{display:contents}
 section[data-slide="1"]>div.relative.z-10>.max-w-xl{order:1;padding:3rem 1.5rem 0}
-section[data-slide="1"]>div:first-child{order:2;margin-top:.75rem;height:min(21rem,42svh)}
+section[data-slide="1"]>div:first-child{order:2;margin-top:.5rem;height:clamp(19rem,46svh,23rem)}
 section[data-slide="1"]>div.relative.z-10>.mb-20{order:3;margin:0 1.5rem 5.5rem 1.85rem}
 }
 @media (min-width:768px) and (max-width:1023px){
