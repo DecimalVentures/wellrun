@@ -4,61 +4,6 @@
 section[aria-label="What owners pay"]>p:first-child,section[aria-label="What owners get"]>p:first-child{font-size:.875rem;line-height:1.25rem}
 section[aria-label="What owners pay"] .font-deck-display{font-size:clamp(2.2rem,min(3.9vw,6.6vh),3.9rem)}
 
-/* Slide 4: static vertical workflow and example Slack thread */
-section:has(.wr-flow-wrap) [data-reveal]{opacity:1!important;animation:none!important;transform:none!important}
-.wr-flow{position:relative;border-radius:1rem;box-shadow:0 0 0 1px #f4f4f433;padding:1.6rem 1.25rem 1.1rem;color:#f4f4f4}
-.wr-tag{position:absolute;top:-.6rem;left:1.25rem;background:#212121;padding:0 .5rem;font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:#f4f4f499}
-.wr-row1,.wr-row2{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr) minmax(0,1.2fr)}
-.wr-row2{margin-top:.9rem}
-.wr-row1>div{display:flex;align-items:center}
-.wr-hl{flex:1;min-width:1rem;height:1px;background:#f4f4f466}
-.wr-node{display:flex;align-items:center;gap:.65rem;border-radius:.8rem;background:#2c2c2c;box-shadow:0 0 0 1px #f4f4f426;padding:.55rem .8rem}
-.wr-node-human{box-shadow:0 0 0 1px #fffa6480;background:#fffa640f}
-.wr-node-t{font-family:Anton,Arial Narrow,sans-serif;text-transform:uppercase;font-size:1.15rem;line-height:1;letter-spacing:.01em}
-.wr-node-human .wr-node-t{font-size:1.4rem}
-.wr-node-c{font-size:.75rem;line-height:1.25;color:#f4f4f4a6;margin-top:.2rem}
-.wr-node-tp{display:grid;grid-template-columns:auto auto;gap:.4rem .9rem;flex:1}
-.wr-tp{display:flex;align-items:center;gap:.5rem}
-.wr-quote{grid-column:1/-1;font-size:.82rem;font-weight:600;line-height:1.25;color:#212121;background:#ffb8fc;border-radius:.5rem;padding:.35rem .55rem}
-.wr-ico{display:grid;place-items:center;flex-shrink:0;width:2.1rem;height:2.1rem;border-radius:999px;color:#212121}
-.wr-ico svg{width:1.1rem;height:1.1rem}
-.wr-ico-lg{width:2.9rem;height:2.9rem}.wr-ico-lg svg{width:1.5rem;height:1.5rem}
-.wr-lime{background:#fffa64}.wr-pink{background:#ffb8fc}.wr-sky{background:#c3dbff}
-.wr-outline{background:transparent;color:#f4f4f4;box-shadow:inset 0 0 0 1px #f4f4f48c}
-.wr-left{display:flex;flex-direction:column;padding-right:0}
-.wr-vl{flex:1;min-height:1rem;margin-left:1.85rem;border-left:1px dashed #f4f4f466}
-.wr-update{border-radius:.8rem;background:#f4f4f4;color:#212121;padding:.65rem .8rem}
-.wr-update-l{font-size:.62rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;opacity:.6}
-.wr-update-t{margin-top:.3rem;font-size:.88rem;font-weight:600;line-height:1.2}
-.wr-update-c{margin-top:.15rem;font-size:.74rem;line-height:1.3;color:#212121b3}
-.wr-steps{list-style:none;margin:0;padding:0 1.5rem;display:grid;gap:.6rem;position:relative}
-.wr-steps:before{content:"";position:absolute;left:50%;top:-.9rem;height:.9rem;border-left:1px solid #f4f4f466}
-.wr-step{position:relative;display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:.6rem;border-radius:.75rem;background:#2c2c2c;box-shadow:0 0 0 1px #f4f4f426;padding:.5rem .75rem}
-.wr-step+.wr-step:before{content:"";position:absolute;left:50%;top:-.6rem;height:.6rem;border-left:1px solid #f4f4f466}
-.wr-step-last:after{content:"";position:absolute;right:100%;top:50%;width:1.5rem;border-top:1px dashed #f4f4f466}
-.wr-step-ext{background:transparent;box-shadow:0 0 0 1px #f4f4f426 inset}
-.wr-num{font-family:"Space Mono",ui-monospace,monospace;font-size:.72rem;color:#fffa64;width:1rem;text-align:center}
-.wr-step .wr-ico{width:1.8rem;height:1.8rem}.wr-step .wr-ico svg{width:1rem;height:1rem}
-.wr-step-t{font-family:Anton,Arial Narrow,sans-serif;text-transform:uppercase;font-size:1rem;line-height:1.05;letter-spacing:.01em}
-.wr-step-c{font-size:.76rem;line-height:1.3;color:#f4f4f4b3;margin-top:.15rem}
-.wr-slack{height:100%;display:flex;flex-direction:column;border-radius:.8rem;background:#1a1d21;box-shadow:0 0 0 1px #f4f4f426;overflow:hidden}
-.wr-slack-h{display:flex;align-items:center;gap:.35rem;padding:.55rem .8rem;border-bottom:1px solid #f4f4f41f;font-size:.85rem}
-.wr-slack-h span{margin-left:auto;font-size:.62rem;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:#f4f4f480}
-.wr-hash{width:.9rem;height:.9rem;color:#f4f4f499}
-.wr-slack-b{display:grid;gap:.6rem;padding:.7rem .8rem;align-content:start}
-.wr-msg{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.55rem;align-items:start}
-.wr-av{display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:.4rem;color:#212121;overflow:hidden}
-.wr-av svg{width:1.05rem;height:1.05rem}
-.wr-av-photo{object-fit:cover}
-.wr-msg-h{display:flex;align-items:center;gap:.35rem;font-size:.8rem;line-height:1.2}
-.wr-app,.wr-hum{font-size:.55rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:.2rem;padding:.05rem .25rem;background:#f4f4f426;color:#f4f4f4b3}
-.wr-hum{background:#c3dbff33;color:#c3dbff}
-.wr-time{font-size:.66rem;color:#f4f4f473}
-.wr-msg-b{font-size:.78rem;line-height:1.35;color:#f4f4f4d9;margin-top:.1rem}
-.wr-mention{background:#c3dbff2e;color:#c3dbff;border-radius:.2rem;padding:0 .15rem}
-@media (min-width:1024px) and (max-height:800px){.wr-flow{padding-top:1.3rem;padding-bottom:.9rem}.wr-row2{margin-top:.7rem}.wr-steps{gap:.45rem}.wr-step+.wr-step:before{top:-.45rem;height:.45rem}.wr-step{padding:.38rem .7rem}.wr-step-c{font-size:.72rem}.wr-msg-b{font-size:.74rem}.wr-slack-b{gap:.45rem}}
-@media (max-width:1023px){.wr-row1,.wr-row2{grid-template-columns:minmax(0,1fr);gap:.75rem}.wr-hl,.wr-vl,.wr-steps:before,.wr-step-last:after{display:none}.wr-row1>div{display:block}.wr-steps{padding:0}.wr-left{order:2}.wr-row2>.wr-c3{order:3}}
-
 /* Slide 1 on phones: title, animation, then door counts */
 @media (max-width:1023px){
 section[data-slide="1"]>div.relative.z-10{display:contents}
@@ -68,6 +13,6 @@ section[data-slide="1"]>div.relative.z-10>.mb-20{order:3;margin:0 1.5rem 5.5rem 
 }
 @media (min-width:768px) and (max-width:1023px){
 section[data-slide="1"]>div.relative.z-10>.max-w-xl{padding-inline:3rem}
-section[data-slide="1"]>div:first-child{height:32rem}
+section[data-slide="1"]>div:first-child{height:min(32rem,45svh)}
 section[data-slide="1"]>div.relative.z-10>.mb-20{margin-inline:3.35rem 3rem}
 }
