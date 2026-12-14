@@ -86,3 +86,6 @@ section[data-slide="4"]>div>div:first-child>p.text-right{opacity:1;color:var(--c
 .wr-comp-title{font-family:var(--font-deck-display);font-size:clamp(1.35rem,min(2vw,3.6vh),1.9rem);font-weight:400;line-height:1.05;text-transform:uppercase;letter-spacing:.01em}
 .wr-comp-body{font-size:.95rem;line-height:1.45;opacity:.72}
 .wr-comp-end{margin-top:1rem;border-radius:.9rem;background:var(--color-deck-lime);color:var(--color-deck-ink);padding:1rem 1.25rem;font-size:clamp(1rem,1.25vw,1.2rem);font-weight:600;line-height:1.4}
+
+/* Slide 13: four risks across on desktop */
+@media (min-width:1024px){section[data-slide="13"] ol{grid-template-columns:repeat(4,minmax(0,1fr))}section[data-slide="13"] ol h3{font-size:clamp(1.5rem,2vw,2.2rem)}}
