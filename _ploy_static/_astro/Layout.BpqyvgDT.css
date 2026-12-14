@@ -89,3 +89,7 @@ section[data-slide="4"]>div>div:first-child>p.text-right{opacity:1;color:var(--c
 
 /* Slide 13: four risks across on desktop */
 @media (min-width:1024px){section[data-slide="13"] ol{grid-template-columns:repeat(4,minmax(0,1fr))}section[data-slide="13"] ol h3{font-size:clamp(1.5rem,2vw,2.2rem)}}
+
+/* Slide 8: space between the calculator line and the savings line */
+section[data-slide="8"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
+@media (min-width:1024px) and (max-height:800px){section[data-slide="8"] h2+p{margin-top:1rem}section[data-slide="8"]>div{gap:1rem}}
