@@ -8,7 +8,6 @@ section[aria-label="What owners pay"] .font-deck-display{font-size:clamp(2.2rem,
 @media (max-width:1023px){
 section[data-slide="1"]>div.relative.z-10{display:contents}
 section[data-slide="1"]>div.relative.z-10>.max-w-xl{order:1;padding:1.75rem 1.5rem 0}
-section[data-slide="1"]>div.relative.z-10>.max-w-xl::before{content:"Open this on a desktop for the best experience.\AOn a phone, it’s mostly a wall of text.";white-space:pre-line;display:block;margin-bottom:1.25rem;padding:.9rem 1rem;border-radius:.9rem;background:var(--color-deck-lime);color:var(--color-deck-ink);font-size:1rem;font-weight:600;line-height:1.4}
 section[data-slide="1"]>div:first-child{order:2;margin-top:.5rem;height:clamp(18rem,39svh,22rem)}
 section[data-slide="1"]>div.relative.z-10>.mb-20{order:3;margin:0 1.5rem 5.5rem 1.85rem}
 }
@@ -141,3 +140,7 @@ section[data-slide="14"] article.bg-deck-paper>.mt-auto{margin-top:0;padding-top
 section[data-slide="14"] .wr-advisor-card{max-width:none;padding:.85rem 1.25rem}
 }
 @media (min-width:1024px) and (max-height:800px){section[data-slide="4"]>div{gap:.75rem}section[data-slide="4"] .wr-next-note{margin-top:0}}
+
+/* Phones and tablets: text-only first screen asking people to use a desktop */
+.wr-desktop-intro{display:none}
+@media (max-width:1023px){.wr-desktop-intro{display:flex;min-height:100svh;scroll-snap-align:start;align-items:center;justify-content:center;padding:2rem 1.75rem;background:var(--color-deck-ink);color:var(--color-deck-paper);text-align:center}.wr-desktop-intro p{max-width:22rem;font-size:clamp(2rem,9vw,3rem);line-height:1.1}}
