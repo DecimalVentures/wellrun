@@ -122,3 +122,22 @@ section[data-slide="8"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
 .wr-advisor-name{font-family:var(--font-deck-display);font-size:clamp(1.15rem,1.5vw,1.5rem);font-weight:400;line-height:1;text-transform:uppercase;letter-spacing:.01em}
 .wr-advisor-bio{margin-top:.25rem;font-size:.85rem;line-height:1.35;color:#f4f4f4bf}
 @media (min-width:768px){.wr-advisor-card{max-width:calc((100% - 2.5rem)/3*2 + 1.25rem)}}
+
+/* Slide 4: everything visible on load; next-slide note centered under the diagram */
+section[data-slide="4"] [data-reveal],section[data-slide="4"] .leak-act,section[data-slide="4"] .leak-update{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
+.wr-next-note{margin-top:calc(-1 * clamp(.5rem,2vh,1.25rem));text-align:center;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--color-deck-lime)}
+/* Slide 14: dark cards; founders as rows on desktop */
+section[data-slide="14"] article.bg-deck-paper{background:#f4f4f40d;color:var(--color-deck-paper);box-shadow:inset 0 0 0 1px #f4f4f426}
+section[data-slide="14"] article.bg-deck-paper>div:first-child p{color:#f4f4f499}
+section[data-slide="14"] article.bg-deck-paper>p{color:#f4f4f4cc}
+section[data-slide="14"] article.bg-deck-paper .bg-deck-lime{color:var(--color-deck-ink)}
+@media (min-width:1024px){
+section[data-slide="14"] .md\:grid-cols-3{grid-template-columns:minmax(0,1fr);gap:.75rem}
+section[data-slide="14"] article.bg-deck-paper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,.9fr);align-items:center;column-gap:2rem;padding:.85rem 1.25rem}
+section[data-slide="14"] article.bg-deck-paper img{width:clamp(3.5rem,9vh,4.5rem);height:clamp(3.5rem,9vh,4.5rem)}
+section[data-slide="14"] article.bg-deck-paper h3{font-size:clamp(1.35rem,1.8vw,1.9rem)}
+section[data-slide="14"] article.bg-deck-paper>p{margin-top:0;font-size:.95rem}
+section[data-slide="14"] article.bg-deck-paper>.mt-auto{margin-top:0;padding-top:0}
+section[data-slide="14"] .wr-advisor-card{max-width:none;padding:.85rem 1.25rem}
+}
+@media (min-width:1024px) and (max-height:800px){section[data-slide="4"]>div{gap:.75rem}section[data-slide="4"] .wr-next-note{margin-top:0}}
