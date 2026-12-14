@@ -93,3 +93,7 @@ section[data-slide="4"]>div>div:first-child>p.text-right{opacity:1;color:var(--c
 /* Slide 8: space between the calculator line and the savings line */
 section[data-slide="8"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
 @media (min-width:1024px) and (max-height:800px){section[data-slide="8"] h2+p{margin-top:1rem}section[data-slide="8"]>div{gap:1rem}}
+
+/* Slide 7: Slack screenshot spans the service column on desktop */
+@media (min-width:1024px){.wr-switch-head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:1.25rem;align-items:center}.wr-switch-shot{width:100%;height:auto;max-height:none}}
+@media (min-width:1024px) and (max-height:800px){section[data-slide="7"]>div{gap:.75rem}section[data-slide="7"]>div>.wr-switch-head{margin-bottom:.25rem}section[data-slide="7"]{padding-bottom:2.25rem}}
