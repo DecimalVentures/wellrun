@@ -103,3 +103,9 @@ section[data-slide="8"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
 .wr-comp-list li{position:relative;padding-left:1.1rem;opacity:.8}
 .wr-comp-list li:before{content:"";position:absolute;left:0;top:.5em;width:.45rem;height:.45rem;border-radius:999px;background:var(--color-deck-lime)}
 .wr-comp-stat{font-family:var(--font-deck-display);font-size:clamp(3rem,min(5vw,9vh),5.5rem);line-height:.95;color:var(--color-deck-lime)}
+
+/* Slide 16: deal terms under the raise */
+.wr-terms{display:grid;grid-template-columns:repeat(3,minmax(0,max-content));gap:1rem clamp(1rem,2.5vw,2.5rem);margin-top:clamp(1rem,3vh,1.75rem);padding-top:clamp(.75rem,2vh,1.25rem);border-top:1px solid #f4f4f426}
+.wr-term-v{font-family:var(--font-deck-display);font-size:clamp(1.8rem,min(3vw,5.5vh),3rem);line-height:1;color:var(--color-deck-paper)}
+.wr-term-l{margin-top:.35rem;font-size:.8rem;font-weight:600;color:#f4f4f4b3}
+.wr-term-l{max-width:9rem}
