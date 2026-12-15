@@ -152,3 +152,6 @@ section[data-slide="17"] .wr-terms{grid-template-columns:repeat(4,minmax(0,max-c
 @media (max-width:639px){section[data-slide="17"] .wr-terms{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Slide 16: three compact supporting boxes on desktop */
 @media (min-width:1024px){section[data-slide="16"] article.rounded-xl{padding:.8rem 1rem;gap:.4rem}section[data-slide="16"] article.rounded-xl>p:first-child{font-size:clamp(1.9rem,min(2.8vw,5.2vh),3.25rem)}section[data-slide="16"] article.rounded-xl>p+p{font-size:.82rem;line-height:1.3}section[data-slide="16"] .content-start.gap-3{gap:.5rem}}
+/* Slide 1 is phone-only; desktop counter mirror */
+.wr-count{display:none}
+@media (min-width:1024px){section.wr-desktop-intro{display:none}.wr-count{display:inline}nav[aria-label="Slide controls"] [aria-live="polite"]:not(.wr-count){display:none}}
