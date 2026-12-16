@@ -17,34 +17,34 @@ section[data-slide="2"]>div:first-child{height:min(32rem,45svh)}
 section[data-slide="2"]>div.relative.z-10>.mb-20{margin-inline:3.35rem 3rem}
 }
 /* Phones: let slide 7 assumption units wrap instead of cutting off */
-@media (max-width:1023px){section[data-slide="9"] .truncate{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.15}}
+@media (max-width:1023px){section[data-slide="10"] .truncate{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.15}}
 /* Phones: more room between the slide 13 projection numbers */
-@media (max-width:639px){section[data-slide="16"] td.font-deck-display{font-size:.9rem;padding-left:.75rem}}
+@media (max-width:639px){section[data-slide="17"] td.font-deck-display{font-size:.9rem;padding-left:.75rem}}
 /* Slide 5 on desktop: three columns (tenant and owner | AI employees | human team and contractor), steps run top to bottom */
 @media (min-width:1024px){
-section[data-slide="5"] .relative.grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.7fr) minmax(0,.95fr);grid-template-rows:auto;grid-auto-rows:auto;column-gap:clamp(2rem,4vw,4rem);row-gap:clamp(.5rem,1.6vh,.9rem);align-items:center;margin-bottom:.5rem}
-section[data-slide="5"] .relative.grid>div[aria-hidden].rounded-2xl{grid-column:2;grid-row:2/6;align-self:stretch;margin:-.6rem -.75rem}
-section[data-slide="5"] .relative.grid>p:nth-of-type(1){grid-column:1;grid-row:1}
-section[data-slide="5"] .relative.grid>p:nth-of-type(2){grid-column:2;grid-row:1}
-section[data-slide="5"] .relative.grid>p:nth-of-type(3){grid-column:3;grid-row:1}
-section[data-slide="5"] .relative.grid>p:nth-of-type(-n+3){align-self:end;padding-bottom:.35rem}
-section[data-slide="5"] .relative.grid>.bg-deck-pink{grid-column:1;grid-row:2;align-self:center}
-section[data-slide="5"] .relative.grid>article:nth-of-type(1){grid-column:2;grid-row:2}
-section[data-slide="5"] .relative.grid>article:nth-of-type(2){grid-column:2;grid-row:3}
-section[data-slide="5"] .relative.grid>article:nth-of-type(3){grid-column:2;grid-row:4}
-section[data-slide="5"] .relative.grid>article:nth-of-type(4){grid-column:2;grid-row:5}
-section[data-slide="5"] .relative.grid>div.items-start.self-start{grid-column:3;grid-row:2;align-self:center}
-section[data-slide="5"] .relative.grid>div.items-center.self-start{grid-column:3;grid-row:3;align-self:center}
-section[data-slide="5"] .relative.grid>.leak-update{grid-column:1;grid-row:5;align-self:center}
-section[data-slide="5"] .relative.grid>.mt-2.self-center{display:none}
-section[data-slide="5"] .leak-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:1.25rem;align-items:center;padding-block:clamp(.55rem,1.5vh,.85rem)}
-section[data-slide="5"] .leak-card>div:first-child{grid-column:1;grid-row:1}
-section[data-slide="5"] .leak-card>h3{grid-column:1;grid-row:2;margin-top:.35rem}
-section[data-slide="5"] .leak-card>ul{grid-column:2;grid-row:1/3;margin-top:0;gap:.15rem}
+section[data-slide="6"] .relative.grid{grid-template-columns:minmax(0,.95fr) minmax(0,1.7fr) minmax(0,.95fr);grid-template-rows:auto;grid-auto-rows:auto;column-gap:clamp(2rem,4vw,4rem);row-gap:clamp(.5rem,1.6vh,.9rem);align-items:center;margin-bottom:.5rem}
+section[data-slide="6"] .relative.grid>div[aria-hidden].rounded-2xl{grid-column:2;grid-row:2/6;align-self:stretch;margin:-.6rem -.75rem}
+section[data-slide="6"] .relative.grid>p:nth-of-type(1){grid-column:1;grid-row:1}
+section[data-slide="6"] .relative.grid>p:nth-of-type(2){grid-column:2;grid-row:1}
+section[data-slide="6"] .relative.grid>p:nth-of-type(3){grid-column:3;grid-row:1}
+section[data-slide="6"] .relative.grid>p:nth-of-type(-n+3){align-self:end;padding-bottom:.35rem}
+section[data-slide="6"] .relative.grid>.bg-deck-pink{grid-column:1;grid-row:2;align-self:center}
+section[data-slide="6"] .relative.grid>article:nth-of-type(1){grid-column:2;grid-row:2}
+section[data-slide="6"] .relative.grid>article:nth-of-type(2){grid-column:2;grid-row:3}
+section[data-slide="6"] .relative.grid>article:nth-of-type(3){grid-column:2;grid-row:4}
+section[data-slide="6"] .relative.grid>article:nth-of-type(4){grid-column:2;grid-row:5}
+section[data-slide="6"] .relative.grid>div.items-start.self-start{grid-column:3;grid-row:2;align-self:center}
+section[data-slide="6"] .relative.grid>div.items-center.self-start{grid-column:3;grid-row:3;align-self:center}
+section[data-slide="6"] .relative.grid>.leak-update{grid-column:1;grid-row:5;align-self:center}
+section[data-slide="6"] .relative.grid>.mt-2.self-center{display:none}
+section[data-slide="6"] .leak-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:1.25rem;align-items:center;padding-block:clamp(.55rem,1.5vh,.85rem)}
+section[data-slide="6"] .leak-card>div:first-child{grid-column:1;grid-row:1}
+section[data-slide="6"] .leak-card>h3{grid-column:1;grid-row:2;margin-top:.35rem}
+section[data-slide="6"] .leak-card>ul{grid-column:2;grid-row:1/3;margin-top:0;gap:.15rem}
 }
 
 /* Slide 5: point to the Slack example on the next slide */
-section[data-slide="5"]>div>div:first-child>p.text-right{opacity:1;color:var(--color-deck-lime);font-size:.8rem;letter-spacing:.08em}
+section[data-slide="6"]>div>div:first-child>p.text-right{opacity:1;color:var(--color-deck-lime);font-size:.8rem;letter-spacing:.08em}
 /* Slide 6: behind the scenes, Slack screenshot */
 .wr-slack{margin:0;display:flex;flex-direction:column;align-items:center;gap:.75rem;min-height:0}
 .wr-slack-frame{display:block;max-width:100%;border-radius:1rem;background:#fff;padding:clamp(.6rem,1.4vw,1.25rem);box-shadow:0 30px 60px -30px #000c;outline-offset:4px}
@@ -75,7 +75,7 @@ section[data-slide="5"]>div>div:first-child>p.text-right{opacity:1;color:var(--c
 .wr-switch-head{display:flex;flex-direction:column;gap:1rem}
 .wr-switch-shot{display:block;width:100%;height:auto;border-radius:.75rem}
 @media (min-width:1024px){.wr-switch-head{flex-direction:row;align-items:center;justify-content:space-between;gap:2rem}.wr-switch-head>h2{flex:1 1 0;min-width:0}.wr-switch-shot{flex:none;width:auto;height:clamp(3.5rem,8.6vh,5.5rem)}}
-@media (min-width:1024px){section[data-slide="8"]>div{gap:clamp(1rem,3vh,2rem)}}
+@media (min-width:1024px){section[data-slide="9"]>div{gap:clamp(1rem,3vh,2rem)}}
 
 /* Slide 12: what if someone else does this */
 .wr-comp{display:grid;gap:1rem}
@@ -87,15 +87,15 @@ section[data-slide="5"]>div>div:first-child>p.text-right{opacity:1;color:var(--c
 .wr-comp-end{margin-top:1rem;border-radius:.9rem;background:var(--color-deck-lime);color:var(--color-deck-ink);padding:1rem 1.25rem;font-size:clamp(1rem,1.25vw,1.2rem);font-weight:600;line-height:1.4}
 
 /* Slide 14: four risks across on desktop */
-@media (min-width:1024px){section[data-slide="14"] ol{grid-template-columns:repeat(4,minmax(0,1fr))}section[data-slide="14"] ol h3{font-size:clamp(1.5rem,2vw,2.2rem)}}
+@media (min-width:1024px){section[data-slide="15"] ol{grid-template-columns:repeat(4,minmax(0,1fr))}section[data-slide="15"] ol h3{font-size:clamp(1.5rem,2vw,2.2rem)}}
 
 /* Slide 9: space between the calculator line and the savings line */
-section[data-slide="9"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
-@media (min-width:1024px) and (max-height:800px){section[data-slide="9"] h2+p{margin-top:1rem}section[data-slide="9"]>div{gap:1rem}}
+section[data-slide="10"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
+@media (min-width:1024px) and (max-height:800px){section[data-slide="10"] h2+p{margin-top:1rem}section[data-slide="10"]>div{gap:1rem}}
 
 /* Slide 8: Slack screenshot spans the service column on desktop */
 @media (min-width:1024px){.wr-switch-head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:1.25rem;align-items:center}.wr-switch-shot{width:100%;height:auto;max-height:none}}
-@media (min-width:1024px) and (max-height:800px){section[data-slide="8"]>div{gap:.75rem}section[data-slide="8"]>div>.wr-switch-head{margin-bottom:.25rem}section[data-slide="8"]{padding-bottom:2.25rem}}
+@media (min-width:1024px) and (max-height:800px){section[data-slide="9"]>div{gap:.75rem}section[data-slide="9"]>div>.wr-switch-head{margin-bottom:.25rem}section[data-slide="9"]{padding-bottom:2.25rem}}
 
 /* Slide 12: switching steps list and churn stat */
 .wr-comp-list{display:grid;gap:.35rem;margin:.25rem 0 0;padding:0;list-style:none;font-size:.95rem;line-height:1.35}
@@ -110,8 +110,8 @@ section[data-slide="9"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
 .wr-term-l{max-width:9rem}
 
 /* Slide 16: five years of projections on desktop */
-@media (min-width:1024px){section[data-slide="16"] .lg\:grid-cols-\[1\.35fr_0\.65fr\]{grid-template-columns:minmax(0,1fr) clamp(15rem,20vw,20rem)}section[data-slide="16"] td.font-deck-display{font-size:clamp(1.2rem,min(2vw,4.4vh),2.6rem)}section[data-slide="16"] tbody th{max-width:13rem}}
-@media (max-width:639px){section[data-slide="16"] td.font-deck-display{font-size:.74rem;padding-left:.3rem}section[data-slide="16"] tbody th{font-size:.7rem}section[data-slide="16"] thead th{font-size:.55rem;letter-spacing:.06em}section[data-slide="16"] .overflow-x-auto{padding-left:.6rem;padding-right:.6rem}}
+@media (min-width:1024px){section[data-slide="17"] .lg\:grid-cols-\[1\.35fr_0\.65fr\]{grid-template-columns:minmax(0,1fr) clamp(15rem,20vw,20rem)}section[data-slide="17"] td.font-deck-display{font-size:clamp(1.2rem,min(2vw,4.4vh),2.6rem)}section[data-slide="17"] tbody th{max-width:13rem}}
+@media (max-width:639px){section[data-slide="17"] td.font-deck-display{font-size:.74rem;padding-left:.3rem}section[data-slide="17"] tbody th{font-size:.7rem}section[data-slide="17"] thead th{font-size:.55rem;letter-spacing:.06em}section[data-slide="17"] .overflow-x-auto{padding-left:.6rem;padding-right:.6rem}}
 
 /* Slide 15: advisor row */
 .wr-advisor{display:grid;gap:.5rem}
@@ -123,23 +123,23 @@ section[data-slide="9"] h2+p{margin-top:clamp(1.25rem,3.5vh,2.25rem)}
 @media (min-width:768px){.wr-advisor-card{max-width:calc((100% - 2.5rem)/3*2 + 1.25rem)}}
 
 /* Slide 5: everything visible on load; next-slide note centered under the diagram */
-section[data-slide="5"] [data-reveal],section[data-slide="5"] .leak-act,section[data-slide="5"] .leak-update{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
+section[data-slide="6"] [data-reveal],section[data-slide="6"] .leak-act,section[data-slide="6"] .leak-update{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
 .wr-next-note{margin-top:calc(-1 * clamp(.5rem,2vh,1.25rem));text-align:center;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--color-deck-lime)}
 /* Slide 15: dark cards; founders as rows on desktop */
-section[data-slide="15"] article.bg-deck-paper{background:#f4f4f40d;color:var(--color-deck-paper);box-shadow:inset 0 0 0 1px #f4f4f426}
-section[data-slide="15"] article.bg-deck-paper>div:first-child p{color:#f4f4f499}
-section[data-slide="15"] article.bg-deck-paper>p{color:#f4f4f4cc}
-section[data-slide="15"] article.bg-deck-paper .bg-deck-lime{color:var(--color-deck-ink)}
+section[data-slide="16"] article.bg-deck-paper{background:#f4f4f40d;color:var(--color-deck-paper);box-shadow:inset 0 0 0 1px #f4f4f426}
+section[data-slide="16"] article.bg-deck-paper>div:first-child p{color:#f4f4f499}
+section[data-slide="16"] article.bg-deck-paper>p{color:#f4f4f4cc}
+section[data-slide="16"] article.bg-deck-paper .bg-deck-lime{color:var(--color-deck-ink)}
 @media (min-width:1024px){
-section[data-slide="15"] .md\:grid-cols-3{grid-template-columns:minmax(0,1fr);gap:.75rem}
-section[data-slide="15"] article.bg-deck-paper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,.9fr);align-items:center;column-gap:2rem;padding:.85rem 1.25rem}
-section[data-slide="15"] article.bg-deck-paper img{width:clamp(3.5rem,9vh,4.5rem);height:clamp(3.5rem,9vh,4.5rem)}
-section[data-slide="15"] article.bg-deck-paper h3{font-size:clamp(1.35rem,1.8vw,1.9rem)}
-section[data-slide="15"] article.bg-deck-paper>p{margin-top:0;font-size:.95rem}
-section[data-slide="15"] article.bg-deck-paper>.mt-auto{margin-top:0;padding-top:0}
-section[data-slide="15"] .wr-advisor-card{max-width:none;padding:.85rem 1.25rem}
+section[data-slide="16"] .md\:grid-cols-3{grid-template-columns:minmax(0,1fr);gap:.75rem}
+section[data-slide="16"] article.bg-deck-paper{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,.9fr);align-items:center;column-gap:2rem;padding:.85rem 1.25rem}
+section[data-slide="16"] article.bg-deck-paper img{width:clamp(3.5rem,9vh,4.5rem);height:clamp(3.5rem,9vh,4.5rem)}
+section[data-slide="16"] article.bg-deck-paper h3{font-size:clamp(1.35rem,1.8vw,1.9rem)}
+section[data-slide="16"] article.bg-deck-paper>p{margin-top:0;font-size:.95rem}
+section[data-slide="16"] article.bg-deck-paper>.mt-auto{margin-top:0;padding-top:0}
+section[data-slide="16"] .wr-advisor-card{max-width:none;padding:.85rem 1.25rem}
 }
-@media (min-width:1024px) and (max-height:800px){section[data-slide="5"]>div{gap:.75rem}section[data-slide="5"] .wr-next-note{margin-top:0}}
+@media (min-width:1024px) and (max-height:800px){section[data-slide="6"]>div{gap:.75rem}section[data-slide="6"] .wr-next-note{margin-top:0}}
 
 /* Slide 1: text-only viewing note */
 .wr-desktop-intro{display:flex;min-height:100svh;scroll-snap-align:start;align-items:center;justify-content:center;padding:2rem 1.75rem;background:var(--color-deck-ink);color:var(--color-deck-paper);text-align:center}.wr-desktop-intro p{max-width:min(22rem,90vw);font-size:clamp(2rem,9vw,3rem);line-height:1.1}
@@ -147,11 +147,11 @@ section[data-slide="15"] .wr-advisor-card{max-width:none;padding:.85rem 1.25rem}
 
 /* Slide 17: projected 2031 value as a fourth term */
 .wr-term-proj{color:var(--color-deck-lime)}
-section[data-slide="17"] .wr-terms{grid-template-columns:repeat(4,minmax(0,max-content))}
-@media (min-width:1024px){section[data-slide="17"] .wr-terms{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:1rem}section[data-slide="17"] .wr-term-l{max-width:none}}
-@media (max-width:639px){section[data-slide="17"] .wr-terms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section[data-slide="18"] .wr-terms{grid-template-columns:repeat(4,minmax(0,max-content))}
+@media (min-width:1024px){section[data-slide="18"] .wr-terms{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:1rem}section[data-slide="18"] .wr-term-l{max-width:none}}
+@media (max-width:639px){section[data-slide="18"] .wr-terms{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Slide 16: three compact supporting boxes on desktop */
-@media (min-width:1024px){section[data-slide="16"] article.rounded-xl{padding:.8rem 1rem;gap:.4rem}section[data-slide="16"] article.rounded-xl>p:first-child{font-size:clamp(1.9rem,min(2.8vw,5.2vh),3.25rem)}section[data-slide="16"] article.rounded-xl>p+p{font-size:.82rem;line-height:1.3}section[data-slide="16"] .content-start.gap-3{gap:.5rem}}
+@media (min-width:1024px){section[data-slide="17"] article.rounded-xl{padding:.8rem 1rem;gap:.4rem}section[data-slide="17"] article.rounded-xl>p:first-child{font-size:clamp(1.9rem,min(2.8vw,5.2vh),3.25rem)}section[data-slide="17"] article.rounded-xl>p+p{font-size:.82rem;line-height:1.3}section[data-slide="17"] .content-start.gap-3{gap:.5rem}}
 /* Slide 1 is phone-only; desktop counter mirror */
 .wr-count{display:none}
 @media (min-width:1024px){section.wr-desktop-intro{display:none}.wr-count{display:inline}nav[aria-label="Slide controls"] [aria-live="polite"]:not(.wr-count){display:none}}
